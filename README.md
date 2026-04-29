@@ -1,0 +1,1 @@
+# Reszecske-egertaszito-effekt
